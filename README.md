@@ -15,7 +15,7 @@ The project captures a sequence of human pose, face, and hand landmarks from liv
 # 🚀 Live Demo
 
 **Try the deployed application:**
-https://real-time-hand-gesture-recognition.streamlit.app/
+https://real-time-hand-gesture-recognition-main-eaq7.streamlit.app/
 
 ---
 
